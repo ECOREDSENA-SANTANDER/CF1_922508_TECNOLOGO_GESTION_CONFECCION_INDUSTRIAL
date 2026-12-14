@@ -23,7 +23,7 @@
     #t_2_1.titulo-segundo.color-acento-contenido(data-aos='fade-right')
       h2 2.1  Capacidad teórica y puntos críticos
     
-    p La capacidad teórica expresa el máximo calculado bajo condiciones ideales, sin considerar pérdidas por interrupciones, ausencias, cambios, fallas o variaciones del proceso. En confección, puede estimarse a partir de los minutos disponibles y del tiempo estándar asignado a la confección del producto u operación (Standard Allowed Minutes, SAM). La capacidad operativa representa un nivel más cercano a las condiciones reales porque incorpora disponibilidad efectiva, eficiencia esperada y restricciones identificadas.
+    p La capacidad teórica expresa el máximo calculado bajo condiciones ideales, sin considerar pérdidas por interrupciones, ausencias, cambios, fallas o variaciones del proceso. En confección, puede estimarse a partir de los minutos disponibles y del tiempo estándar asignado a la confección del producto u operación (#[em Standard Allowed Minutes], SAM). La capacidad operativa representa un nivel más cercano a las condiciones reales porque incorpora disponibilidad efectiva, eficiencia esperada y restricciones identificadas.
 
     .cajon.color-acento-contenido.bg-color-8.p-4.mb-4(data-aos="fade")
       p.mb-0.text-center #[b Capacidad teórica en unidades = minutos totales disponibles ÷ SAM del producto]
@@ -93,19 +93,19 @@
     .row.justify-content-center.mb-5
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.h-100.p-4
-          p.text-center.mb-0 Identificar operaciones con acumulación persistente de trabajo.
+          p.mb-0 Identificar operaciones con acumulación persistente de trabajo.
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.h-100.p-4
-          p.text-center.mb-0 Comparar el ritmo de entrada y salida de cada etapa.
+          p.mb-0 Comparar el ritmo de entrada y salida de cada etapa.
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.h-100.p-4
-          p.text-center.mb-0 Verificar paradas, esperas, abastecimiento y cambios de referencia.
+          p.mb-0 Verificar paradas, esperas, abastecimiento y cambios de referencia.
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.h-100.p-4
-          p.text-center.mb-0 Relacionar la restricción observada con el periodo y la orden analizada.
+          p.mb-0 Relacionar la restricción observada con el periodo y la orden analizada.
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.h-100.p-4
-          p.text-center.mb-0 Registrar la fuente del dato y la condición en la que fue obtenido.
+          p.mb-0 Registrar la fuente del dato y la condición en la que fue obtenido.
         
     .row.justify-content-center.align-items-end
       .col-lg-8(data-aos="fade-right")
@@ -223,6 +223,8 @@
       .col-lg-4.d-none.d-lg-block(data-aos="fade-left")
         img(src='@/assets/curso/temas/t2/12.png', alt='')
     
+    p La curva de experiencia representa la variación del tiempo o del costo unitario a medida que aumenta la producción acumulada y se estabiliza la ejecución. El planteamiento clásico de Wright (1936) mostró que la repetición puede asociarse con reducciones sistemáticas del esfuerzo unitario. En confección, esta relación debe interpretarse con cautela porque también influyen el cambio de método, la complejidad, el material, la disponibilidad de aditamentos y la estabilidad de la referencia. 
+
     .cajon.color-acento-contenido.bg-color-8.p-4.mb-4(data-aos="fade")
       p.mb-0 #[b Precaución metodológica:] la reducción del tiempo no debe atribuirse automáticamente a la experiencia. La comparación exige conservar el mismo método, producto, estándar, condiciones técnicas y unidad de medida. Si alguno de estos elementos cambia, la serie debe segmentarse.
     

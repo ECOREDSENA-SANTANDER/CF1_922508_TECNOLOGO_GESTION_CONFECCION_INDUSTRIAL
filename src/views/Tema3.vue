@@ -89,7 +89,8 @@
           img(src='@/assets/curso/temas/t3/4.png', alt='')
       .row.justify-content-center(titulo="Fórmula básica")
         .col-11.col-lg-6
-          p.mb-4 Minutos estándar producidos = unidades aceptadas x SAM. Cuando durante el mismo periodo se ejecutan varias operaciones o referencias, los resultados deben calcularse por separado y sumarse posteriormente:
+          p.mb-2 Minutos estándar producidos = unidades aceptadas x SAM. 
+          p.mb-4 Cuando durante el mismo periodo se ejecutan varias operaciones o referencias, los resultados deben calcularse por separado y sumarse posteriormente:
           h4 Fórmula para varias referencias
           p Minutos estándar totales = (unidades de la referencia A x SAM de la referencia A) + (unidades de la referencia B x SAM de la referencia B) + los resultados de las demás referencias incluidas.
           p Esta conversión evita tratar como equivalentes productos con contenidos de trabajo distintos.
@@ -102,10 +103,10 @@
           img(src='@/assets/curso/temas/t3/6.png', alt='')
       .row.justify-content-center(titulo="Fórmula de eficiencia individual")
         .col-11.col-lg-6
-          p Eficiencia individual = minutos estándar producidos ÷ minutos reales contabilizados x 100.
-          p Si una operación tiene un SAM de 0,75 minutos y durante 420 minutos se obtienen 500 unidades aceptadas, el cálculo se realiza en dos pasos:
+          p Eficiencia individual (%) = (minutos estándar producidos ÷ minutos reales contabilizados) x 100. 
+          p Si una operación tiene un SAM de 0,75 minutos y durante 420 minutos se obtienen 500 unidades aceptadas, el cálculo se realiza en dos pasos: 
           p #[b a) Minutos estándar producidos:] 500 unidades x 0,75 minutos = 375 minutos estándar.
-          p #[b b) Eficiencia individual:]  375 minutos estándar ÷ 420 minutos reales x 100 = 89,29 %.
+          p #[b b) Eficiencia individual:]  (375 minutos estándar ÷ 420 minutos reales) x 100 = 89,29 %.
         .col-lg-5.mb-4.d-none.d-lg-block
           img(src='@/assets/curso/temas/t3/7.png', alt='')
         .col-11
@@ -113,23 +114,20 @@
           p El denominador requiere una definición estable. Algunas organizaciones utilizan los minutos de presencia, mientras otras descuentan pausas programadas, reuniones o tiempos clasificados como no productivos. Como estas decisiones modifican el resultado, deben aplicarse con el mismo criterio en todos los periodos comparados.
       .row.justify-content-center(titulo="Eficiencia del módulo")
         .col-11.col-lg-6.mb-4.mb-md-0
-          p.mb-4 Minutos estándar producidos = unidades aceptadas x SAM. Cuando durante el mismo periodo se ejecutan varias operaciones o referencias, los resultados deben calcularse por separado y sumarse posteriormente:  
-          h4 Fórmula para varias referencias
-          p Minutos estándar totales = (unidades de la referencia A x SAM de la referencia A) + (unidades de la referencia B x SAM de la referencia B) + los resultados de las demás referencias incluidas.
-          p Esta conversión evita tratar como equivalentes productos con contenidos de trabajo distintos.
+          p.mb-4 La eficiencia del módulo relaciona los minutos estándar producidos por el conjunto con la suma de los minutos reales aportados por las personas incluidas en la medición.    
         .col-lg-5.d-none.d-lg-block
           img(src='@/assets/curso/temas/t3/8.png', alt='')
       .row.justify-content-center(titulo="Fórmula de eficiencia del módulo")
         .col-11.col-lg-6
-          p Eficiencia del módulo = minutos estándar producidos por el módulo ÷ minutos reales totales del módulo x 100.
-          p.mb-4 Cuando todas las personas participan durante el mismo intervalo, los minutos reales totales se obtienen multiplicando el número de integrantes por el tiempo contabilizado para cada uno:            
+          p Eficiencia del módulo (%) = (minutos estándar producidos por el módulo ÷ minutos reales totales del módulo) x 100. 
+          p.mb-4 Cuando todas las personas participan durante el mismo intervalo, los minutos reales totales se obtienen multiplicando el número de integrantes por el tiempo contabilizado para cada uno:           
         .col-lg-5.d-none.d-lg-block
           img(src='@/assets/curso/temas/t3/9.png', alt='')
         .col-11
-          h4 Minutos reales del módulo
-          p Minutos reales totales = número de personas x minutos contabilizados por persona.
-          p Si existen entradas, salidas, permisos o asignaciones parciales, debe sumarse el tiempo real de cada persona. Utilizar una duración uniforme en esas condiciones produciría una disponibilidad superior a la realmente aportada.
-          p Cuando el módulo entrega prendas completas, puede aplicarse el SAM total de la referencia. Si solo ejecuta una parte de la secuencia, deben sumarse los SAM de las operaciones desarrolladas. Aplicar el SAM completo a un conjunto que realiza únicamente algunas operaciones sobrestima los minutos estándar y altera la eficiencia. 
+          h4 Minutos reales del módulo 
+          p Minutos reales totales = número de personas x minutos contabilizados por persona. 
+          p Si existen entradas, salidas, permisos o asignaciones parciales, debe sumarse el tiempo real de cada persona. Utilizar una duración uniforme en esas condiciones produciría una disponibilidad superior a la realmente aportada. 
+          p Cuando el módulo entrega prendas completas, puede aplicarse el SAM total de la referencia. Si solo ejecuta una parte de la secuencia, deben sumarse los SAM de las operaciones desarrolladas. Aplicar el SAM completo a un conjunto que realiza únicamente algunas operaciones sobrestima los minutos estándar y altera la eficiencia.
     
     .row.justify-content-center.mb-5
       .col-lg-8(data-aos="fade-right")
@@ -198,7 +196,7 @@
                 p Si el módulo está integrado por 12 personas y cada una aporta 450 minutos, el tiempo real total corresponde a:
                 p 12 personas x 450 minutos = 5.400 minutos reales.
                 p La eficiencia obtenida es:
-                p 4.794 minutos estándar ÷ 5.400 minutos reales x 100 = 88,78 %.
+                p (4.794 minutos estándar ÷ 5.400 minutos reales) x 100 = 88,78 %.
                 p Sumar únicamente las 300 unidades impediría reconocer que la referencia B incorpora mayor contenido de trabajo. La conversión a minutos estándar establece una base común para la comparación.
               .col-lg-6.d-none.d-lg-block
                 img(src='@/assets/curso/temas/t3/11.png', alt='')
@@ -213,28 +211,28 @@
     .row.justify-content-center.mb-5(data-aos="fade")
       .col-lg-3.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4.h-100
-          p.text-center.mb-0 Utilizar el mismo método de cálculo.
+          p.mb-0 Utilizar el mismo método de cálculo.
       .col-lg-3.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4.h-100
-          p.text-center.mb-0 Mantener estable la definición del tiempo contabilizado.
+          p.mb-0 Mantener estable la definición del tiempo contabilizado.
       .col-lg-3.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4.h-100
-          p.text-center.mb-0 Aplicar el SAM vigente para la referencia.
+          p.mb-0 Aplicar el SAM vigente para la referencia.
       .col-lg-3.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4.h-100
-          p.text-center.mb-0 Separar productos con distinto contenido estándar.
+          p.mb-0 Separar productos con distinto contenido estándar.
       .col-lg-3.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4.h-100
-          p.text-center.mb-0 Evitar duplicidades entre unidades procesadas, reprocesadas y aceptadas.
+          p.mb-0 Evitar duplicidades entre unidades procesadas, reprocesadas y aceptadas.
+      .col-lg-3.col-md-6.mb-3
+        .tarjeta.bg-color-9.p-4.h-100.d-flex.align-items-center
+          p.mb-0 Registrar cambios de personal, maquinaria, material y método.
+      .col-lg-3.col-md-6.mb-3
+        .tarjeta.bg-color-9.p-4.h-100.d-flex.align-items-center
+          p.mb-0 Comparar periodos y alcances equivalentes.
       .col-lg-3.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4.h-100
-          p.text-center.mb-0 Registrar cambios de personal, maquinaria, material y método.
-      .col-lg-3.col-md-6.mb-3
-        .tarjeta.bg-color-9.p-4.h-100
-          p.text-center.mb-0 Comparar periodos y alcances equivalentes.
-      .col-lg-3.col-md-6.mb-3
-        .tarjeta.bg-color-9.p-4.h-100
-          p.text-center.mb-0 Confirmar que la producción corresponda al mismo intervalo del tiempo utilizado.
+          p.mb-0 Confirmar que la producción corresponda al mismo intervalo del tiempo utilizado.
 
     .subt.mb-4(data-aos='fade-right')
       img(src='@/assets/curso/temas/t1/subt.svg', alt='')
@@ -265,7 +263,7 @@
         .row.justify-content-center
           .col-lg-5.col-11
             h4 Capacidad teórica
-            p.mb-4 La capacidad teórica supone una eficiencia del 100%.
+            p.mb-4 La capacidad teórica supone una eficiencia del 100 %.
             h5 Fórmula de capacidad teórica
             p Capacidad teórica = minutos disponibles ÷ SAM de la prenda.
             p Para un módulo de 12 personas, con 440 minutos laborables por persona y un SAM de 18 minutos por prenda:
@@ -434,8 +432,8 @@
                 th Lectura técnica
             tbody
               tr
-                td Cumplimiento de producción
-                td Producción real ÷ producción programada x 100.
+                td Cumplimiento de producción (%)
+                td (Producción real ÷ producción programada) x 100.
                 td Muestra la proporción de la meta alcanzada durante el periodo.
               tr
                 td Tasa de salida
@@ -458,8 +456,8 @@
                 td Unidades trasladadas ÷ intervalo observado.
                 td Describe la frecuencia de los movimientos entre operaciones.
               tr
-                td Entrega completa
-                td Lotes con cantidad e identificación correctas ÷ lotes transferidos x 100.
+                td Entrega completa (%)
+                td (Lotes con cantidad e identificación correctas ÷ lotes transferidos) x 100.
                 td Evalúa la integridad documental y cuantitativa de las transferencias.                     
       .col-lg-4.d-none.d-lg-block(data-aos="fade-left")
         img(src='@/assets/curso/temas/t3/15.png', alt='')
@@ -470,8 +468,8 @@
       .col-lg-7(data-aos="fade-left")
         .d-flex.align-items-start.mb-3
           img.w-80x.d-none.d-lg-block.me-3(src='@/assets/curso/temas/t3/17.svg', alt='')
-          p.mb-0 El reporte debe mantener continuidad entre turnos sin convertirse en una narración extensa. Los campos estructurados permiten comparar periodos; la sección de novedades aporta el contexto que las cifras no contienen. Cuando se presenta una diferencia, conviene separar el hecho observado, su duración, el efecto y la acción inmediata. La causa solo se registra como confirmada si existe evidencia; de lo contrario, se identifica como preliminar o pendiente de verificación.
-        p.mb-0 La identificación de la orden y la referencia evita atribuir a toda la planta una condición localizada. También permite relacionar el reporte con materiales, estándares y especificaciones. Si durante el turno se procesaron varias referencias, los datos deben segmentarse o indicar con claridad el alcance de cada registro. Consolidar productos diferentes bajo un único resultado puede ocultar variaciones de SAM, construcción, complejidad o requerimientos de calidad.
+          p.mb-0 El cumplimiento debe calcularse sobre productos equivalentes. Consolidar referencias diferentes únicamente por cantidad puede ocultar variaciones en SAM y complejidad. Cuando existe mezcla de productos, conviene complementar las unidades físicas con los minutos estándar programados y producidos. 
+        p.mb-0 La tasa de salida requiere una regla de aceptación. Si se contabilizan unidades que aún no han superado el punto de verificación definido, la cifra representa producción procesada, no salida conforme. 
     
     p.mb-5 El producto en proceso se registra en una hora de corte. Además de la cantidad, deben identificarse la ubicación y el estado: pendiente de procesamiento, en espera, retenido, devuelto o listo para transferir.
 
@@ -502,24 +500,24 @@
                 td Consumo real menos consumo estándar.
                 td Expresa la cantidad utilizada por encima o por debajo del referente.
               tr
-                td Índice de consumo
-                td Consumo real ÷ consumo estándar x 100.
+                td Índice de consumo (%)
+                td (Consumo real ÷ consumo estándar) x 100.
                 td Relaciona el consumo observado con la cantidad prevista.
               tr
-                td Desperdicio
-                td Material descartado ÷ material entregado x 100.
+                td Desperdicio (%)
+                td (Material descartado ÷ material entregado) x 100.
                 td Muestra la proporción que no se incorpora al producto ni puede aprovecharse.
               tr
-                td Aprovechamiento
-                td Material incorporado al producto ÷ material consumido x 100.
+                td Aprovechamiento (%)
+                td (Material incorporado al producto ÷ material consumido) x 100.
                 td Establece qué proporción del material consumido permanece en el resultado aceptado.
               tr
                 td Rendimiento por unidad
                 td Unidades conformes ÷ cantidad de material consumido.
                 td Relaciona la salida conforme con el material utilizado.
               tr
-                td Devolución aprovechable
-                td Material devuelto en buen estado ÷ material entregado x 100.
+                td Devolución aprovechable (%)
+                td (Material devuelto en buen estado ÷ material entregado) x 100.
                 td Identifica la proporción que puede reintegrarse al inventario.
               tr
                 td Diferencia no identificada
@@ -540,37 +538,37 @@
         .tarjeta-avatar
           img(src='@/assets/curso/temas/t3/19.svg', alt='')
           .tarjeta.bg-color-11
-            .p-4
+            .p-4.px-lg-5
               h4.text-center Material incorporado al producto
-              p.mb-0.text-center Cantidad utilizada efectivamente en las unidades fabricadas.
+              p.mb-0 Cantidad utilizada efectivamente en las unidades fabricadas.
       .col-md-6.col-lg-4.mb-3
         .tarjeta-avatar
           img(src='@/assets/curso/temas/t3/20.svg', alt='')
           .tarjeta.bg-color-11
-            .p-4
+            .p-4.px-lg-5
               h4.text-center Desperdicio
-              p.mb-0.text-center Material descartado que no puede reincorporarse al proceso.
+              p.mb-0 Material descartado que no puede reincorporarse al proceso.
       .col-md-6.col-lg-4.mb-3
         .tarjeta-avatar
           img(src='@/assets/curso/temas/t3/21.svg', alt='')
           .tarjeta.bg-color-11
-            .p-4
+            .p-4.px-lg-5
               h4.text-center Material devuelto
-              p.mb-0.text-center Sobrante identificado que conserva condiciones de uso.
+              p.mb-0 Sobrante identificado que conserva condiciones de uso.
       .col-md-6.col-lg-4.mb-3
         .tarjeta-avatar
           img(src='@/assets/curso/temas/t3/22.svg', alt='')
           .tarjeta.bg-color-11
-            .p-4
+            .p-4.px-lg-5
               h4.text-center Material en proceso
-              p.mb-0.text-center Cantidad entregada que todavía permanece asociada con una orden activa.
+              p.mb-0 Cantidad entregada que todavía permanece asociada con una orden activa.
       .col-md-6.col-lg-4.mb-3
         .tarjeta-avatar
           img(src='@/assets/curso/temas/t3/23.svg', alt='')
           .tarjeta.bg-color-11
-            .p-4
+            .p-4.px-lg-5
               h4.text-center Diferencia no identificada
-              p.mb-0.text-center Cantidad que no puede relacionarse con los destinos anteriores y requiere conciliación.
+              p.mb-0 Cantidad que no puede relacionarse con los destinos anteriores y requiere conciliación.
     
     p.mb-5 Todas las magnitudes deben expresarse en unidades compatibles. No es válido restar metros de tejido, kilogramos de retal y unidades de accesorios dentro del mismo balance. Cada material requiere un cálculo independiente.
 
@@ -595,32 +593,32 @@
                 th Lectura técnica
             tbody
               tr
-                td Unidades defectuosas
-                td Unidades con uno o más defectos ÷ unidades inspeccionadas x 100.
+                td Unidades defectuosas (%)
+                td (Unidades con uno o más defectos ÷ unidades inspeccionadas) x 100.
                 td Muestra la proporción de productos afectados por al menos un incumplimiento.
               tr
                 td Defectos por cien unidades
-                td Número de defectos ÷ unidades inspeccionadas x 100.
+                td (Número de defectos ÷ unidades inspeccionadas) x 100.
                 td Expresa la frecuencia de hallazgos y puede superar 100.
               tr
-                td Rendimiento a la primera
-                td Unidades conformes sin reproceso ÷ unidades procesadas x 100.
+                td Rendimiento a la primera (%)
+                td (Unidades conformes sin reproceso ÷ unidades procesadas) x 100.
                 td Indica qué proporción cumplió los requisitos desde la primera ejecución.
               tr
-                td Reproceso
-                td Unidades intervenidas nuevamente ÷ unidades procesadas x 100.
+                td Reproceso (%)
+                td (Unidades intervenidas nuevamente ÷ unidades procesadas) x 100.
                 td Muestra la proporción que necesitó trabajo adicional.
               tr
-                td Rechazo
-                td Unidades no recuperables ÷ unidades inspeccionadas x 100.
+                td Rechazo (%)
+                td (Unidades no recuperables ÷ unidades inspeccionadas) x 100.
                 td Cuantifica la proporción que no puede liberarse.
               tr
-                td Liberación conforme
-                td Unidades aceptadas ÷ unidades verificadas x 100.
+                td Liberación conforme (%)
+                td (Unidades aceptadas ÷ unidades verificadas) x 100.
                 td Relaciona la salida aprobada con el total evaluado.
               tr
-                td Recurrencia de defecto
-                td Defectos de una misma categoría ÷ defectos totales x 100.
+                td Recurrencia de defecto (%)
+                td (Defectos de una misma categoría ÷ defectos totales) x 100.
                 td Identifica la concentración de hallazgos repetitivos.
       .col-lg-4.d-none.d-lg-block(data-aos="fade-left")
         img(src='@/assets/curso/temas/t3/24.png', alt='')

@@ -244,19 +244,19 @@
     .row.justify-content-center.mb-4(data-aos="fade")
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4
-          p.text-center.mb-0 Registrar la hora de inicio y finalización de la interrupción.
+          p.mb-0 Registrar la hora de inicio y finalización de la interrupción.
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4
-          p.text-center.mb-0 Indicar el recurso, la operación y la orden afectada.
+          p.mb-0 Indicar el recurso, la operación y la orden afectada.
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4
-          p.text-center.mb-0 Utilizar una categoría de causa previamente definida.
+          p.mb-0 Utilizar una categoría de causa previamente definida.
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4
-          p.text-center.mb-0 Describir la evidencia disponible sin sustituirla por suposiciones.
+          p.mb-0 Describir la evidencia disponible sin sustituirla por suposiciones.
       .col-lg-4.col-md-6.mb-3
         .tarjeta.bg-color-9.p-4
-          p.text-center.mb-0 Relacionar la acción inmediata y el estado al cierre del turno.
+          p.mb-0 Relacionar la acción inmediata y el estado al cierre del turno.
     
     p Al cierre del turno, el reporte debe distinguir lo resuelto de lo pendiente. Una acción inmediata puede contener el efecto sin eliminar la causa; por ejemplo, trasladar temporalmente una operación mantiene el flujo, pero no corrige la indisponibilidad del recurso original. Esta distinción evita cerrar eventos solo porque la producción se reanudó y facilita que el seguimiento continúe con la responsabilidad y el plazo correspondientes.
 

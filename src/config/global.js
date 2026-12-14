@@ -247,7 +247,7 @@ export default {
     },
     {
       referencia:
-        'International Organization for Standardization. (2014a). Automation systems and integration—Key performance indicators (KPIs) for manufacturing operations management - Part 1: Overview, concepts and terminology (ISO 22400-1:2014).',
+        'International Organization for Standardization. (2014a). Automation systems and integration - Key performance indicators (KPIs) for manufacturing operations management - Part 1: Overview, concepts and terminology (ISO 22400-1:2014).',
       link: '',
     },
     {
@@ -327,7 +327,7 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: ' ',
+          nombre: 'Johann Sebastián Teran Carvajal',
           cargo: 'Animador y productor audiovisual',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -337,7 +337,7 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: ' ',
+          nombre: 'Erika Daniela Manrique Rueda',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },

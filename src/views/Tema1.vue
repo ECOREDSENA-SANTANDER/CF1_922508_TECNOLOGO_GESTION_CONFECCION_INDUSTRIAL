@@ -215,11 +215,12 @@
       img(src='@/assets/curso/temas/t1/10.png', alt='')
       .bg-color-1.p-4
         .tarjeta.bg-white.p-4
+          p.px-lg-4 Explore el pódcast #[b Recursos técnicos, maquinaria y flujo de materiales] para reconocer los equipos, las herramientas y los procesos que intervienen en la producción de prendas de vestir, e identificar cómo contribuyen a la organización y eficiencia del proceso productivo.
           TarjetaAudio.color-acento-botones.mb-3(
           texto="<b>Pódcast:</b> Recursos técnicos, maquinaria y flujo de materiales"
-          :audio="require_src('@/assets/actividad/audio/success.mp3')")
+          :audio="require_src('@/assets/curso/temas/t1/Podcast1_CF1_922508.mp3')")
           .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
-          p.mb-0.px-lg-4 Explore el pódcast #[b Recursos técnicos, maquinaria y flujo de materiales] para reconocer los equipos, las herramientas y los procesos que intervienen en la producción de prendas de vestir, e identificar cómo contribuyen a la organización y eficiencia del proceso productivo.
+          
     
     .subt.mb-4(data-aos='fade-right')
       img(src='@/assets/curso/temas/t1/subt.svg', alt='')
@@ -294,11 +295,12 @@
       img(src='@/assets/curso/temas/t1/13.png', alt='')
       .bg-color-1.p-4
         .tarjeta.bg-white.p-4
+          p.px-lg-4 Explore el pódcast #[b Maquinaria para preparación, extendido y corte] para identificar los equipos utilizados en estas etapas de la confección y comprender su importancia en el aprovechamiento de los materiales, la precisión del corte y la eficiencia del proceso productivo.
           TarjetaAudio.color-acento-botones.mb-4(
           texto="<b>Pódcast:</b> Maquinaria para preparación, extendido y corte"
-          :audio="require_src('@/assets/actividad/audio/success.mp3')")
+          :audio="require_src('@/assets/curso/temas/t1/Podcast2_CF1_922508.mp3')")
           .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
-          p.mb-0.px-lg-4 Explore el pódcast #[b Maquinaria para preparación, extendido y corte] para identificar los equipos utilizados en estas etapas de la confección y comprender su importancia en el aprovechamiento de los materiales, la precisión del corte y la eficiencia del proceso productivo.
+          
 
     p.mb-4 Después del corte, las piezas deben separarse sin perder la relación establecida por talla, color, lote u orden. Los piquetes, perforaciones y demás señales utilizadas para orientar el ensamble requieren una ejecución precisa, ya que una marca desplazada puede inducir errores de posicionamiento. La preparación también puede incluir numeración, clasificación, formación de paquetes y asociación de componentes complementarios.
 
@@ -474,37 +476,37 @@
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/23.svg' alt='')
-                  p.text-center Confirmar que el equipo corresponde con la operación especificada.
+                  p Confirmar que el equipo corresponde con la operación especificada.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/24.svg' alt='')
-                  p.text-center Revisar el estado de agujas, cuchillas, superficies, correas, guías y elementos móviles.
+                  p Revisar el estado de agujas, cuchillas, superficies, correas, guías y elementos móviles.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/25.svg' alt='')
-                  p.text-center Comprobar la estabilidad de las regulaciones y la respuesta de los controles.
+                  p Comprobar la estabilidad de las regulaciones y la respuesta de los controles.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/26.svg' alt='')
-                  p.text-center Verificar guardas, protectores y dispositivos de parada.
+                  p Verificar guardas, protectores y dispositivos de parada.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/27.svg' alt='')
-                  p.text-center Validar la disponibilidad de energía, aire comprimido, vapor o extracción cuando se requieran.
+                  p Validar la disponibilidad de energía, aire comprimido, vapor o extracción cuando se requieran.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/28.svg' alt='')
-                  p.text-center Realizar una prueba con el material y los insumos definidos para la referencia.
+                  p Realizar una prueba con el material y los insumos definidos para la referencia.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/29.svg' alt='')
-                  p.text-center Registrar las condiciones bajo las cuales se obtuvo el resultado aceptable.
+                  p Registrar las condiciones bajo las cuales se obtuvo el resultado aceptable.
     
     .subt.mb-4(data-aos='fade-right')
       img(src='@/assets/curso/temas/t1/subt.svg', alt='')
@@ -771,52 +773,52 @@
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/41.svg' alt='')
-                  p.text-center Identificar el material, componente o subconjunto que se desplaza.
+                  p Identificar el material, componente o subconjunto que se desplaza.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/42.svg' alt='')
-                  p.text-center Precisar el origen y el destino de cada transferencia.
+                  p Precisar el origen y el destino de cada transferencia.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/43.svg' alt='')
-                  p.text-center Registrar el medio de manejo y la unidad trasladada.
+                  p Registrar el medio de manejo y la unidad trasladada.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/44.svg' alt='')
-                  p.text-center Comprobar la correspondencia con la secuencia operacional.
+                  p Comprobar la correspondencia con la secuencia operacional.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/45.svg' alt='')
-                  p.text-center Verificar la identificación de orden, referencia, talla, color y lote.
+                  p Verificar la identificación de orden, referencia, talla, color y lote.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/46.svg' alt='')
-                  p.text-center Reconocer los puntos de espera, acumulación, devolución o mezcla.
+                  p Reconocer los puntos de espera, acumulación, devolución o mezcla.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/47.svg' alt='')
-                  p.text-center Examinar las condiciones de protección y conservación.
+                  p Examinar las condiciones de protección y conservación.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/48.svg' alt='')
-                  p.text-center Confirmar que los equipos y dispositivos utilizados sean compatibles con el material.
+                  p Confirmar que los equipos y dispositivos utilizados sean compatibles con el material.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/49.svg' alt='')
-                  p.text-center Diferenciar los recursos disponibles de aquellos que se encuentran efectivamente habilitados.
+                  p Diferenciar los recursos disponibles de aquellos que se encuentran efectivamente habilitados.
                 .tarjeta.bg-color-2.p-4
                   .row.justify-content-center.mb-3
                     .col-5.col-md-6.col-lg-8
                       img(src='@/assets/curso/temas/t1/50.svg' alt='')
-                  p.text-center Documentar las brechas entre las necesidades de la operación y los medios existentes.
+                  p Documentar las brechas entre las necesidades de la operación y los medios existentes.
     
     p.mb-0 La lectura conjunta de recursos, maquinaria y flujo muestra el funcionamiento real de la planta. Una interrupción atribuida inicialmente a la máquina puede originarse en la ausencia de piezas, en un aditamento incompatible o en una instrucción técnica incompleta. Del mismo modo, una acumulación de material puede relacionarse con la capacidad de una operación, con el tamaño de los paquetes o con la forma de liberar las órdenes. El análisis técnico debe conservar estas relaciones y evitar conclusiones basadas en un único elemento observado.
 
